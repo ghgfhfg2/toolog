@@ -25,10 +25,6 @@ faq:
 
 명단만 붙여넣고 당첨 인원만 정하면 바로 결과가 나옵니다.
 
-## 오늘 개선 선택 기준
-최근 품질 개선 이력이 `pomodoro-timer`, `readability-checker`, `time-difference-calculator`, `korean-name-romanizer`, `png-compressor`, `json-merge`, `link-list-cleaner` 등에 집중되어 있어 같은 툴 반복을 피했습니다.
-`lucky-draw-picker`는 실제 이벤트나 모임에서 바로 공유할 결과를 만드는 picker형 도구라, 빈값·중복명·당첨 인원 초과·모바일 복사 흐름 같은 오류 가능성과 사용성 보강 가치가 커 오늘 개선 대상으로 골랐습니다.
-
 ## 사용 방법
 1. 참여자 이름을 한 줄에 한 명씩 입력하거나 쉼표로 구분해 붙여넣습니다.
 2. 당첨 인원을 `1명 이상`으로 입력합니다.
